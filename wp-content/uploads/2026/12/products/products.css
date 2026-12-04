@@ -128,6 +128,7 @@
   .wm_gal{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:680px){
+  .wm_hero_bg{background-image:url('/wp-content/uploads/2026/12/products-hero-plant-1-m.jpg')!important;background-position:center 62%!important}
   .wm_hero{min-height:340px}
   .wm_hero .wm_wrap{padding-top:54px;padding-bottom:54px}
   .wm_hero h1{font-size:32px}
