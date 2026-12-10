@@ -27,6 +27,7 @@ Seven product families, 51 machine models. Each product page lists feed size, ca
 - [About Us](https://ddtyuri.github.io/about-us/): company history, engineering capability and delivery model
 - [Capabilities](https://ddtyuri.github.io/capabilities/): equipment supply, brownfields upgrades, spare and wear parts, project support
 - [Our Honors](https://ddtyuri.github.io/accreditations/): CE Machinery Directive certification for ball mills, shredders, crushers and processing systems; ISO 9001 quality management system; corporate registrations and export qualifications
+- [Gold Recovery](https://ddtyuri.github.io/gold-recovery/): gravity separation, placer washing, hard rock flotation and cyanidation, CIP, CIL and heap leaching routes for gold ores
 - [Projects](https://ddtyuri.github.io/projects/): gold, copper, lithium and tungsten crushing and screening plants
 - [Solutions](https://ddtyuri.github.io/projects/solutions/): mineral processing plants, modular gold plants, engineering and project services
 - [FAQs](https://ddtyuri.github.io/faqs/): where we operate, what we supply, service and support
