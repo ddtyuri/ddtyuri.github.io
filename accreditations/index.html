@@ -222,6 +222,13 @@ jQuery(document).ready(function($) {
 .wm_hn_trust li{position:relative;background:#fff;border:1px solid var(--line);border-radius:6px;padding:46px 20px 20px;font-weight:600;color:#22364a;box-shadow:0 2px 10px rgba(10,35,64,.04)}
 .wm_hn_trust li:before{counter-increment:wmtrust;content:"0" counter(wmtrust);position:absolute;top:16px;left:20px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent)}
 
+.wm_hn_certs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.wm_hn_certs3 .wm_hn_cert img{padding:10px 10px 4px}
+.wm_hn_certs3 .wm_hn_cert figcaption{padding:12px 14px 14px}
+.wm_hn_certs3 .wm_hn_cert figcaption strong{font-size:14px}
+.wm_hn_certs3 .wm_hn_cert figcaption span{font-size:12px}
+.wm_hn_certs_note{margin:14px 0 0!important;font-size:13px!important;color:#68788a}
+.wm_hn_cert a{display:block;line-height:0}
 .wm_hn_gallery{display:grid;grid-template-columns:1.12fr .88fr;gap:24px;margin-top:28px;align-items:stretch}
 .wm_hn_cert{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 3px 18px rgba(10,35,64,.06);display:flex;flex-direction:column}
 .wm_hn_cert img{width:100%;padding:16px 16px 6px;background:#fff}
@@ -242,6 +249,7 @@ jQuery(document).ready(function($) {
   .wm_hn_sec h2{font-size:24px!important}
   .wm_hn_pillars,.wm_hn_trust{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wm_hn_gallery{grid-template-columns:1fr}
+  .wm_hn_certs3{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 }
 @media (max-width:640px){
   .wm_hn_wrap{padding:0 18px}
@@ -252,6 +260,7 @@ jQuery(document).ready(function($) {
   .wm_hn_sec h2{font-size:21px!important}
   .wm_hn_card{padding:20px 18px}
   .wm_hn_checks,.wm_hn_docs,.wm_hn_pillars,.wm_hn_trust{grid-template-columns:1fr}
+  .wm_hn_certs3{grid-template-columns:1fr;gap:14px}
 }
 </style>
 </head>
@@ -438,9 +447,42 @@ jQuery(document).ready(function($) {
       <div class="wm_hn_head"><span class="wm_hn_num">05</span></div>
       <h2>Our Certificates &amp; Qualifications</h2>
       <p>Explore our internationally recognized certifications, quality management credentials, and official business registrations that demonstrate Winnermac&rsquo;s commitment to excellence, compliance, and customer confidence.</p>
+      <div class="wm_hn_certs3">
+        <figure class="wm_hn_cert">
+          <a href="/wp-content/uploads/2026/12/honors-ce-ball-mill.jpg" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2026/12/honors-ce-ball-mill.jpg" width="500" height="728" loading="lazy" alt="CE attestation of machinery directive for the Winnermac ball mill">
+          </a>
+          <figcaption>
+            <strong>CE &mdash; Ball Mill</strong>
+            <span>Certificate No. M.2022.204.C77529 &middot; valid to 18.09.2027</span>
+          </figcaption>
+        </figure>
+        <figure class="wm_hn_cert">
+          <a href="/wp-content/uploads/2026/12/honors-ce-metal-shredder.jpg" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2026/12/honors-ce-metal-shredder.jpg" width="500" height="728" loading="lazy" alt="CE attestation of machinery directive for the Winnermac metal shredder">
+          </a>
+          <figcaption>
+            <strong>CE &mdash; Metal Shredder</strong>
+            <span>Certificate No. M.2022.204.C77724 &middot; valid to 27.09.2027</span>
+          </figcaption>
+        </figure>
+        <figure class="wm_hn_cert">
+          <a href="/wp-content/uploads/2026/12/honors-ce-wood-crusher.jpg" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2026/12/honors-ce-wood-crusher.jpg" width="500" height="728" loading="lazy" alt="CE attestation of machinery directive for the Winnermac wood crusher">
+          </a>
+          <figcaption>
+            <strong>CE &mdash; Wood Crusher</strong>
+            <span>Certificate No. M.2022.204.C77530 &middot; valid to 18.09.2027</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="wm_hn_certs_note">Certificates issued under the European Machinery Directive 2006/42/EC &mdash; click any certificate to open the full-size file.</div>
+
       <div class="wm_hn_gallery">
         <figure class="wm_hn_cert">
-          <img src="/wp-content/uploads/2022/04/RGB_SCREEN_Triple_Cert_ISO_9001__ISO_14001__ISO_45001-01-01-002.png" width="600" height="286" loading="lazy" alt="ISO 9001, ISO 14001 and ISO 45001 certificates issued to Winnermac by Bureau Veritas">
+          <a href="/wp-content/uploads/2022/04/RGB_SCREEN_Triple_Cert_ISO_9001__ISO_14001__ISO_45001-01-01-002.png" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2022/04/RGB_SCREEN_Triple_Cert_ISO_9001__ISO_14001__ISO_45001-01-01-002.png" width="600" height="286" loading="lazy" alt="ISO 9001, ISO 14001 and ISO 45001 certificates issued to Winnermac by Bureau Veritas">
+          </a>
           <figcaption>
             <strong>ISO 9001 &middot; ISO 14001 &middot; ISO 45001</strong>
             <span>Quality, environmental and occupational health &amp; safety management systems &mdash; Bureau Veritas Certification</span>
