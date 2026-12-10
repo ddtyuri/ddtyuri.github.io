@@ -7,15 +7,18 @@
  *   b) prepares a pre-filled email to WM_FORM.to in the visitor's mail app,
  *      with Gmail / Outlook web compose as fallbacks.
  *
- * To switch to server-side delivery set endpoint (+ accessKey when required):
- *   Static Forms : https://api.staticforms.dev/submit   + accessKey
- *   Formspree    : https://formspree.io/f/<form-id>
+ * Server-side delivery is live through FormSubmit (https://formsubmit.co):
+ * the AJAX endpoint accepts the POST and emails the recipient directly, so the
+ * visitor never leaves the page. The recipient address must be activated once
+ * (FormSubmit mails an "Activate Form" link before the first delivery).
+ * Swap endpoint for Static Forms (api.staticforms.dev/submit + accessKey) or
+ * Formspree (https://formspree.io/f/<form-id>) if you ever move providers.
  */
 (function () {
   'use strict';
 
   var WM_FORM = {
-    endpoint: '',
+    endpoint: 'https://formsubmit.co/ajax/evita@winnermac.com',
     accessKey: '',
     to: 'evita@winnermac.com',
     subjectPrefix: 'Website inquiry'
@@ -119,28 +122,47 @@
     window.location.href = url;
   }
 
-  function submitRemote(d) {
-    var payload = {
-      accessKey: WM_FORM.accessKey,
+  function isFormSubmit() {
+    return WM_FORM.endpoint.indexOf('formsubmit.co') !== -1;
+  }
+
+  function payloadOf(d) {
+    var base = {
       name: d.name,
       email: d.email,
       phone: d.phone,
       subject: subjectOf(d),
       message: d.message,
-      _subject: subjectOf(d),
-      _replyto: d.email,
-      _template: 'table',
-      _captcha: 'false',
       page: d.page
     };
+    if (isFormSubmit()) {
+      base._subject = subjectOf(d);
+      base._template = 'table';
+      base._captcha = 'false';
+      base._honey = '';
+      return base;
+    }
+    base.accessKey = WM_FORM.accessKey;
+    base._subject = subjectOf(d);
+    base._replyto = d.email;
+    base._captcha = 'false';
+    return base;
+  }
+
+  function submitRemote(d) {
     return fetch(WM_FORM.endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(payload)
+      body: JSON.stringify(payloadOf(d))
     }).then(function (r) {
       return r.text().then(function (t) {
         if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 120));
-        try { return JSON.parse(t); } catch (e) { return {}; }
+        var data = {};
+        try { data = JSON.parse(t) || {}; } catch (e) { data = {}; }
+        if (data.success === false || data.success === 'false') {
+          throw new Error(data.message || 'endpoint refused the message');
+        }
+        return data;
       });
     });
   }
@@ -214,7 +236,9 @@
     if (!row) return;
     var p = document.createElement('p');
     p.className = 'wm-cf-hint';
-    p.textContent = 'Submitting opens a pre-filled email to ' + WM_FORM.to + ' — press Send there to reach us.';
+    p.textContent = WM_FORM.endpoint
+      ? 'We reply to every inquiry within one business day. Fields marked * are required.'
+      : 'Submitting opens a pre-filled email to ' + WM_FORM.to + ' — press Send there to reach us.';
     p.style.cssText = 'margin:12px 0 0;font-size:13px;line-height:1.5;color:#5b6b78';
     row.parentNode.insertBefore(p, row.nextSibling);
   }
