@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Winnermac Knowledge Center</title>
+  <link>https://ddtyuri.github.io/knowledge/</link>
+  <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
+  <language>en-US</language>
+  <lastBuildDate>Thu, 10 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How to Size a Gold Recovery Flowsheet Before You Buy Equipment</title>
+    <link>https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/</guid>
+    <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Solution Design</category>
+    <description>Most gold plant budgets are lost before the first purchase order — in the flowsheet. Here is the order we size a circuit in, and the five numbers that change everything downstream.</description>
+  </item>
+  <item>
+    <title>Winnermac Publishes the 2026 Gold Recovery Process Guide</title>
+    <link>https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Company News</category>
+    <description>A single reference page now covers all six routes we build for — gravity, placer washing, flotation with cyanidation, CIP, CIL and heap leaching.</description>
+  </item>
+  <item>
+    <title>CIP vs CIL: Layout, Residence Time and Which One Pays Back</title>
+    <link>https://ddtyuri.github.io/knowledge/cip-vs-cil-plant-design/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cip-vs-cil-plant-design/</guid>
+    <pubDate>Tue, 08 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Solution Design</category>
+    <description>CIP and CIL are often quoted as if they were interchangeable. They are not: one decision moves tank volume, carbon inventory and the whole plant layout.</description>
+  </item>
+  <item>
+    <title>Inside a Three-Stage Crushing Circuit</title>
+    <link>https://ddtyuri.github.io/knowledge/three-stage-crushing-walkthrough/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/three-stage-crushing-walkthrough/</guid>
+    <pubDate>Sun, 06 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Videos</category>
+    <description>Sixty seconds through a three-stage circuit: what each crusher is doing, where the closed-side settings sit, and which screen closes which stage.</description>
+  </item>
+  <item>
+    <title>Jaw or Cone Crusher for the Primary Stage? A Selection Table</title>
+    <link>https://ddtyuri.github.io/knowledge/jaw-vs-cone-primary-crusher/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/jaw-vs-cone-primary-crusher/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Jaw crushers take the blast rock; cone crushers make the shape. Knowing which job you are hiring for removes most of the argument.</description>
+  </item>
+  <item>
+    <title>Vibrating Screen Selection: Six Numbers That Decide Throughput</title>
+    <link>https://ddtyuri.github.io/knowledge/vibrating-screen-selection/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/vibrating-screen-selection/</guid>
+    <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Screens are usually the cheapest machine in the circuit and the most common bottleneck. Six numbers explain almost every undersized screen.</description>
+  </item>
+</channel>
+</rss>

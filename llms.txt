@@ -38,3 +38,12 @@ Seven product families, 51 machine models. Each product page lists feed size, ca
 - Pricing is quoted per project; no list prices are published.
 - Equipment is built to order in Zhengzhou, China, and shipped to site.
 - Site language: English (en).
+
+## Knowledge Center
+- [Knowledge Center](https://ddtyuri.github.io/knowledge/): index of process guides, equipment know-how and company news.
+- [How to Size a Gold Recovery Flowsheet Before You Buy Equipment](https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/): A practical sizing sequence for gold recovery plants: ore characterization, target grind, gravity versus leaching, capacity buffer and utility load. Includes a route comparison table.
+- [Winnermac Publishes the 2026 Gold Recovery Process Guide](https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/): Winnermac has published a consolidated guide to six gold recovery routes, covering process steps, typical equipment and selection criteria for each.
+- [CIP vs CIL: Layout, Residence Time and Which One Pays Back](https://ddtyuri.github.io/knowledge/cip-vs-cil-plant-design/): How carbon-in-pulp and carbon-in-leach circuits differ in layout, tank volume, carbon inventory and operating cost, and how to choose between them for a gold project.
+- [Inside a Three-Stage Crushing Circuit](https://ddtyuri.github.io/knowledge/three-stage-crushing-walkthrough/): A short walkthrough of a three-stage crushing circuit: primary jaw, secondary cone, tertiary cone and the screens that close each stage.
+- [Jaw or Cone Crusher for the Primary Stage? A Selection Table](https://ddtyuri.github.io/knowledge/jaw-vs-cone-primary-crusher/): Compare jaw and cone crushers for primary crushing duty: maximum feed size, abrasion, moisture, product shape and capacity, with a practical selection table.
+- [Vibrating Screen Selection: Six Numbers That Decide Throughput](https://ddtyuri.github.io/knowledge/vibrating-screen-selection/): Screen sizing is decided by six numbers: feed rate, bulk density, moisture, aperture, deck slope and stroke. How each one changes the screen you should buy.
