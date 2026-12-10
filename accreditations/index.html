@@ -227,6 +227,12 @@ jQuery(document).ready(function($) {
 .wm_hn_certs3 .wm_hn_cert figcaption{padding:12px 14px 14px}
 .wm_hn_certs3 .wm_hn_cert figcaption strong{font-size:14px}
 .wm_hn_certs3 .wm_hn_cert figcaption span{font-size:12px}
+.wm_hn_subhead{margin:38px 0 0!important;font-size:19px!important;color:#0a2340!important;padding-bottom:10px;border-bottom:1px solid #e3eaf1}
+.wm_hn_certs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.wm_hn_certs2 .wm_hn_cert img{width:100%;height:520px;object-fit:contain;padding:10px;background:#fff}
+.wm_hn_certs2 .wm_hn_cert figcaption{padding:12px 14px 14px}
+.wm_hn_certs2 .wm_hn_cert figcaption strong{font-size:14px}
+.wm_hn_certs2 .wm_hn_cert figcaption span{font-size:12px}
 .wm_hn_certs_note{margin:14px 0 0!important;font-size:13px!important;color:#68788a}
 .wm_hn_cert a{display:block;line-height:0}
 .wm_hn_gallery{display:grid;grid-template-columns:1.12fr .88fr;gap:24px;margin-top:28px;align-items:stretch}
@@ -261,6 +267,8 @@ jQuery(document).ready(function($) {
   .wm_hn_card{padding:20px 18px}
   .wm_hn_checks,.wm_hn_docs,.wm_hn_pillars,.wm_hn_trust{grid-template-columns:1fr}
   .wm_hn_certs3{grid-template-columns:1fr;gap:14px}
+  .wm_hn_certs2{grid-template-columns:1fr;gap:14px}
+  .wm_hn_certs2 .wm_hn_cert img{height:420px}
 }
 </style>
 </head>
@@ -490,9 +498,31 @@ jQuery(document).ready(function($) {
         </figure>
         <div class="wm_hn_cta">
           <h3>Need the full document pack?</h3>
-          <p>CE declarations of conformity, business licence, foreign trade operator registration and export qualifications are available to qualified buyers and partners on request.</p>
+          <p>Signed CE declarations of conformity, tax registration documents and export qualification certificates are available to qualified buyers and partners on request.</p>
           <a class="wm_hn_btn" href="/contact-us/">Request certificates</a>
         </div>
+      </div>
+
+      <h3 class="wm_hn_subhead">Business registrations</h3>
+      <div class="wm_hn_certs2">
+        <figure class="wm_hn_cert">
+          <a href="/wp-content/uploads/2026/12/honors-business-license.jpg" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2026/12/honors-business-license.jpg" width="479" height="771" loading="lazy" alt="Business licence of Winnermac Heavy Industrial Machinery Co., Ltd.">
+          </a>
+          <figcaption>
+            <strong>Business Licence</strong>
+            <span>Unified social credit code 91410100099166484W &middot; registered 22.04.2014, valid to 21.04.2064</span>
+          </figcaption>
+        </figure>
+        <figure class="wm_hn_cert">
+          <a href="/wp-content/uploads/2026/12/honors-foreign-trade-registration.jpg" target="_blank" rel="noopener">
+            <img src="/wp-content/uploads/2026/12/honors-foreign-trade-registration.jpg" width="514" height="786" loading="lazy" alt="Foreign trade operator registration form of Winnermac Heavy Industrial Machinery Co., Ltd.">
+          </a>
+          <figcaption>
+            <strong>Foreign Trade Operator Registration</strong>
+            <span>Registration No. 01605608 &middot; import/export enterprise code 410099166484</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
