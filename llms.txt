@@ -20,7 +20,7 @@ Seven product families, 51 machine models. Each product page lists feed size, ca
 - [Sand Making Machine](https://ddtyuri.github.io/products/#sand-making): VSI sand makers, sand washers, fine sand recycling machines
 - [Grinding Equipment](https://ddtyuri.github.io/products/#grinding): ball mills, vertical roller mills, ultrafine mills, high pressure grinding mills
 - [Feeder and Conveyor](https://ddtyuri.github.io/products/#feeder-conveyor): vibrating feeders, belt conveyors
-- [Screen and Classifier](https://ddtyuri.github.io/products/#screen-classifier): inclined, horizontal and triple-shaft vibrating screens
+- [Screen and Classifier](https://ddtyuri.github.io/products/#screen-classifier): inclined, horizontal and triple-shaft vibrating screens, rotary scrubbers
 
 ## Company
 
