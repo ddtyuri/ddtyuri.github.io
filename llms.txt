@@ -41,6 +41,7 @@ Seven product families, 51 machine models. Each product page lists feed size, ca
 
 ## Knowledge Center
 - [Knowledge Center](https://ddtyuri.github.io/knowledge/): index of process guides, equipment know-how and company news.
+- [Ball Mill, Rod Mill or SAG: Choosing the Grinding Stage](https://ddtyuri.github.io/knowledge/ball-mill-vs-rod-mill/): A comparison of rod, ball and SAG milling for mineral processing: feed size, product curve shape, capital cost, power and where each one earns its place.
 - [How to Size a Gold Recovery Flowsheet Before You Buy Equipment](https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/): A practical sizing sequence for gold recovery plants: ore characterization, target grind, gravity versus leaching, capacity buffer and utility load. Includes a route comparison table.
 - [Winnermac Publishes the 2026 Gold Recovery Process Guide](https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/): Winnermac has published a consolidated guide to six gold recovery routes, covering process steps, typical equipment and selection criteria for each.
 - [Ball Mill Grinding Media: Size, Charge and Liner Shape That Move Your P80](https://ddtyuri.github.io/knowledge/ball-mill-grinding-media/): How ball size, ball charge, mill speed and liner profile interact to set your grind size — and the four measurements that tell you the mill is working as designed.
