@@ -22,6 +22,25 @@ Seven product families, 51 machine models. Each product page lists feed size, ca
 - [Feeder and Conveyor](https://ddtyuri.github.io/products/#feeder-conveyor): vibrating feeders, belt conveyors
 - [Screen and Classifier](https://ddtyuri.github.io/products/#screen-classifier): inclined, horizontal and triple-shaft vibrating screens, rotary scrubbers
 
+## Spare and Wear Parts
+
+Crusher wear parts and mill liners cast to drawing in manganese, chrome-moly, high-chrome iron and
+ceramic-composite grades. Parts are made to order from your drawing or part number; castings up to 18 t.
+
+- [Spare and Wear Parts](https://ddtyuri.github.io/spare-and-wear-parts/): crusher wear parts, mill liners and custom castings made to drawing
+- [Cone Crusher Liners](https://ddtyuri.github.io/spare-and-wear-parts/cone-crusher-liners/): Manganese and TIC-reinforced cone crusher liners cast to your chamber profile: mantles, bowl liners, concaves, feed cones and arm guards, 50-8,000 kg per piece.
+- [Jaw Crusher Plates](https://ddtyuri.github.io/spare-and-wear-parts/jaw-crusher-plates/): Jaw plates, cheek plates and toggle plates cast in Mn18 or Mn22 manganese steel, with plain, corrugated and toothed profiles cut to your crusher's drawing.
+- [Gyratory Crusher Liners](https://ddtyuri.github.io/spare-and-wear-parts/gyratory-crusher-liners/): Gyratory crusher wear parts cast to drawing: mantles, concave segments, bottom shell liners, spider caps, arm liners and rim liners in manganese steel.
+- [Impact Crusher Wear Parts](https://ddtyuri.github.io/spare-and-wear-parts/impact-crusher-blow-bars/): High-chrome blow bars, breaker plate liners, apron liners and frame liners for horizontal-shaft impact crushers, in Cr20, Cr26 and ceramic-composite grades.
+- [VSI Crusher Wear Parts](https://ddtyuri.github.io/spare-and-wear-parts/vsi-crusher-wear-parts/): VSI wear parts cast and tungsten-carbide tipped: rotor tips, back-up tips, anvils and anvil rings, feed tubes, cavity wear plates, taper locks and rotor bosses.
+- [Mill Shell Liners](https://ddtyuri.github.io/spare-and-wear-parts/mill-shell-liners/): Shell liners for ball, rod, AG and SAG mills cast in chrome-moly steel and high-chrome iron, with wave, step, corrugated and smooth profiles matched to your mill speed.
+- [Mill Lifter Bars](https://ddtyuri.github.io/spare-and-wear-parts/mill-lifter-bars/): Lifter bars for ball, rod and SAG mills: cast Cr-Mo or high-chrome, from 60 to 300 mm high, with spacing and profile matched to mill speed and charge.
+- [Feed & Discharge End Liners](https://ddtyuri.github.io/spare-and-wear-parts/mill-feed-and-discharge-liners/): Feed head liners, discharge end liners and trunnion area protection for ball, rod and SAG mills, cast in Cr-Mo, high-chrome iron and manganese steel.
+- [Mill Grates](https://ddtyuri.github.io/spare-and-wear-parts/mill-grates/): Mill grates and pulp lifters cast in high-chrome iron and Cr-Mo steel, with slot widths from 6 to 40 mm and radii matched to your discharge end.
+- [Vertical Roller Mill Wear Parts](https://ddtyuri.github.io/spare-and-wear-parts/vrm-wear-parts/): VRM grinding rollers and table liners cast in high-chrome iron and hardfaced alloy steel, plus feed chute liners and nozzle ring protection, 2-25 t per piece.
+- [Ceramic Grinding Rollers](https://ddtyuri.github.io/spare-and-wear-parts/ceramic-grinding-rollers/): Ceramic-composite grinding rollers: 40-60 mm ceramic inserts in a high-chrome iron matrix, cast in one pour for 150-300% of the life of a chrome roller.
+- [Custom Cast Wear Parts](https://ddtyuri.github.io/spare-and-wear-parts/custom-cast-wear-parts/): Made-to-drawing wear castings for chutes, hoppers, feeders and crushers: pattern making, manganese, chrome and alloy steel, up to 18 t per piece.
+
 ## Company
 
 - [About Us](https://ddtyuri.github.io/about-us/): company history, engineering capability and delivery model
