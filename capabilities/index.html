@@ -314,9 +314,9 @@ jQuery(document).ready(function($) {
 <style>
 .wmc_feat{margin:0 0 34px}
 .et_pb_row_2.et_pb_row{margin-left:auto!important;margin-right:auto!important}
-.et_pb_row_2 .et_pb_column{padding:0 18px!important}
-.et_pb_row_2 .et_pb_column:first-child{padding-left:0!important}
-.et_pb_row_2 .et_pb_column:last-child{padding-right:0!important}
+.et_pb_row_2 .et_pb_column{padding:0!important}
+.et_pb_row_2 .et_pb_image,.et_pb_row_2 .et_pb_heading,.et_pb_row_2 .et_pb_button_module_wrapper{margin-right:0!important}
+.et_pb_row_2 .et_pb_image{margin-bottom:18px!important}
 .wmc_feat_inner{display:flex;background:#fff;border:1px solid #e7ecf3;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(15,40,75,.09)}
 .wmc_feat_media{flex:0 0 46%;min-height:340px;background-size:cover;background-position:center}
 .wmc_feat_body{flex:1;padding:36px 40px;box-sizing:border-box}
@@ -328,6 +328,9 @@ jQuery(document).ready(function($) {
 .wmc_feat_list li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:#15a8de}
 .wmc_feat_btn{display:inline-block;background:#15a8de;color:#fff!important;font-weight:700;font-size:14px;padding:13px 24px;border-radius:4px;text-decoration:none!important}
 .wmc_feat_btn:hover{background:#0f86b5}
+.et_pb_row_2 .et_pb_image{width:100%!important;max-width:100%!important}
+.et_pb_row_2 .et_pb_image .et_pb_image_wrap{display:block;width:100%!important}
+.et_pb_row_2 .et_pb_image img{display:block;width:100%!important;height:auto!important;max-width:100%!important}
 @media(max-width:980px){.wmc_feat_inner{flex-direction:column}.wmc_feat_media{min-height:220px}.wmc_feat_body{padding:26px 22px}.wmc_feat_body h2{font-size:22px}}
 </style>
 <div class="wmc_feat_inner">
@@ -342,6 +345,24 @@ jQuery(document).ready(function($) {
 <li>Installation, commissioning, operator training and after-sales wear parts</li>
 </ul>
 <a class="wmc_feat_btn" href="/projects/solutions/">See our mineral processing solutions</a>
+</div>
+</div><div class="wmc_facts">
+<style>
+.wmc_facts{margin:26px 0 0}
+.wmc_facts_in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#e7ecf3;border:1px solid #e7ecf3;border-radius:10px;overflow:hidden}
+.wmc_facts_in>div{background:#fff;padding:20px 22px}
+.wmc_facts_in b{display:block;font-size:23px;line-height:1.15;color:#0f2138;font-weight:700;letter-spacing:-.01em}
+.wmc_facts_in span{display:block;font-size:12px;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:#7b8497;margin-top:7px}
+@media(max-width:980px){.wmc_facts_in{grid-template-columns:1fr 1fr}.wmc_facts_in b{font-size:20px}}
+@media(max-width:480px){.wmc_facts_in{grid-template-columns:1fr}}
+</style>
+<div class="wmc_facts_in">
+<div><b>2014</b><span>Established in Zhengzhou, Henan, China</span></div>
+<div><b>52 models</b><span>Across seven product families</span></div>
+<div><b>18 t</b><span>Largest single wear casting poured</span></div>
+<div><b>15-40 days</b><span>Typical production lead time</span></div>
+<div><b>ISO 9001 / 14001 / 45001</b><span>Certified management systems</span></div>
+<div><b>CE</b><span>Machinery Directive certification</span></div>
 </div>
 </div>
 </div>

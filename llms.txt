@@ -12,7 +12,7 @@ Certifications: ISO 9001 (quality), ISO 14001 (environment), ISO 45001 (occupati
 
 ## Products
 
-Seven product families, 51 machine models. Each product page lists feed size, capacity and motor power.
+Seven product families, 52 machine models. Each product page lists feed size, capacity and motor power.
 
 - [Crushing Equipment](https://ddtyuri.github.io/products/#crushing-equipment): jaw crushers, cone crushers, impact crushers, vertical shaft impactors
 - [Mineral Processing Equipment](https://ddtyuri.github.io/products/#mineral-processing): thickeners, flotation machines, leaching tanks, shaking tables, spiral chutes, centrifugal concentrators, magnetic separators
