@@ -19,9 +19,9 @@
 
 /* ---------- hero ---------- */
 .kb_hero{position:relative;color:#fff;padding:96px 0 88px;
-  background:url(/wp-content/uploads/2026/12/wm-hero-plant-wide.jpg) center 42%/cover no-repeat}
+  background:url(/wp-content/uploads/2026/12/kb-hero-plant.jpg) center 42%/cover no-repeat}
 .kb_hero:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;
-  background:linear-gradient(100deg,rgba(6,26,50,.96) 0%,rgba(6,26,50,.88) 45%,rgba(6,26,50,.45) 100%)}
+  background:linear-gradient(100deg,rgba(6,26,50,.90) 0%,rgba(6,26,50,.72) 42%,rgba(6,26,50,.30) 100%)}
 .kb_hero .kb_wrap{position:relative;z-index:1}
 .kb_hero h1{font-size:56px;line-height:1.06;margin:16px 0 0;color:#fff;font-weight:700;letter-spacing:-.01em;max-width:940px}
 .kb_hero p{margin:18px 0 0;max-width:660px;font-size:19px;line-height:1.6;color:#cfe3f2}
@@ -248,4 +248,8 @@
   .kb_body td:before{content:attr(data-th);display:block;font-size:10.5px;text-transform:uppercase;
     letter-spacing:.07em;color:#8394a3;font-weight:700;margin-bottom:3px}
   .kb_body td:first-child{background:#f7fafc}
+}
+
+@media(max-width:783px){
+.kb_hero:before{background:linear-gradient(180deg,rgba(6,26,50,.88) 0%,rgba(6,26,50,.78) 55%,rgba(6,26,50,.90) 100%)}
 }
