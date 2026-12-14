@@ -6,7 +6,15 @@
   <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Sat, 12 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Reading Ball Mill Liner Wear Before It Costs You Tonnage</title>
+    <link>https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</guid>
+    <pubDate>Mon, 14 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Liner wear is the slowest and most expensive failure in a grinding circuit, because it never announces itself. It just quietly takes your tonnage.</description>
+  </item>
   <item>
     <title>Ball Mill, Rod Mill or SAG: Choosing the Grinding Stage</title>
     <link>https://ddtyuri.github.io/knowledge/ball-mill-vs-rod-mill/</link>
