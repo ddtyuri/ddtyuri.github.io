@@ -19,7 +19,7 @@
 
 /* ---------- hero ---------- */
 .kb_hero{position:relative;color:#fff;padding:96px 0 88px;
-  background:url(/wp-content/uploads/2026/12/kb-hero-plant.jpg) center 42%/cover no-repeat}
+  background:url(/wp-content/uploads/2026/12/kb-hero-plant2.jpg) center 42%/cover no-repeat}
 .kb_hero:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;
   background:linear-gradient(100deg,rgba(6,26,50,.90) 0%,rgba(6,26,50,.72) 42%,rgba(6,26,50,.30) 100%)}
 .kb_hero .kb_wrap{position:relative;z-index:1}
@@ -251,5 +251,5 @@
 }
 
 @media(max-width:783px){
-.kb_hero:before{background:linear-gradient(180deg,rgba(6,26,50,.88) 0%,rgba(6,26,50,.78) 55%,rgba(6,26,50,.90) 100%)}
+.kb_hero:before{background:linear-gradient(180deg,rgba(6,26,50,.66) 0%,rgba(6,26,50,.56) 55%,rgba(6,26,50,.82) 100%)}
 }
