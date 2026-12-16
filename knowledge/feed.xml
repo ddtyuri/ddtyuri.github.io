@@ -6,7 +6,15 @@
   <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Mon, 14 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Cone Crusher Cavity Selection: Fine, Medium or Coarse</title>
+    <link>https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>The same cone crusher can be a coarse secondary or a fine tertiary. The cavity is the difference, and picking it wrong is the most common specification error we see.</description>
+  </item>
   <item>
     <title>Reading Ball Mill Liner Wear Before It Costs You Tonnage</title>
     <link>https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</link>

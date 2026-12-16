@@ -115,10 +115,41 @@
 <url><loc>https://ddtyuri.github.io/spare-and-wear-parts/ceramic-grinding-rollers/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://ddtyuri.github.io/spare-and-wear-parts/custom-cast-wear-parts/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url>
+    <loc>https://ddtyuri.github.io/products/grid-type-ball-mill/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ddtyuri.github.io/products/overflow-type-ball-mill/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ddtyuri.github.io/products/rod-mill/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ddtyuri.github.io/products/high-weir-spiral-classifier/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ddtyuri.github.io/products/submerged-spiral-classifier/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ddtyuri.github.io/knowledge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</loc>
@@ -171,31 +202,6 @@
   <url>
     <loc>https://ddtyuri.github.io/knowledge/vibrating-screen-selection/</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ddtyuri.github.io/products/grid-type-ball-mill/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ddtyuri.github.io/products/overflow-type-ball-mill/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ddtyuri.github.io/products/rod-mill/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ddtyuri.github.io/products/high-weir-spiral-classifier/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ddtyuri.github.io/products/submerged-spiral-classifier/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
