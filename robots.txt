@@ -29,4 +29,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://ddtyuri.github.io/sitemap.xml
+Sitemap: https://ballmillmining.com/sitemap.xml
