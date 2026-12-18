@@ -2,87 +2,95 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Winnermac Knowledge Center</title>
-  <link>https://ballmillmining.com/knowledge/</link>
-  <atom:link href="https://ballmillmining.com/knowledge/feed.xml" rel="self" type="application/rss+xml" />
+  <link>https://ddtyuri.github.io/knowledge/</link>
+  <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Wed, 16 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>What Actually Limits Jaw Crusher Throughput</title>
+    <link>https://ddtyuri.github.io/knowledge/jaw-crusher-throughput/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/jaw-crusher-throughput/</guid>
+    <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>If your jaw crusher is 30 per cent under nameplate, the machine is usually fine. The feed, the setting or the way it is fed is not.</description>
+  </item>
   <item>
     <title>Cone Crusher Cavity Selection: Fine, Medium or Coarse</title>
-    <link>https://ballmillmining.com/knowledge/cone-crusher-cavity-selection/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/cone-crusher-cavity-selection/</guid>
+    <link>https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/</guid>
     <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>The same cone crusher can be a coarse secondary or a fine tertiary. The cavity is the difference, and picking it wrong is the most common specification error we see.</description>
   </item>
   <item>
     <title>Reading Ball Mill Liner Wear Before It Costs You Tonnage</title>
-    <link>https://ballmillmining.com/knowledge/ball-mill-liner-wear/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/ball-mill-liner-wear/</guid>
+    <link>https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/ball-mill-liner-wear/</guid>
     <pubDate>Mon, 14 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>Liner wear is the slowest and most expensive failure in a grinding circuit, because it never announces itself. It just quietly takes your tonnage.</description>
   </item>
   <item>
     <title>Ball Mill, Rod Mill or SAG: Choosing the Grinding Stage</title>
-    <link>https://ballmillmining.com/knowledge/ball-mill-vs-rod-mill/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/ball-mill-vs-rod-mill/</guid>
+    <link>https://ddtyuri.github.io/knowledge/ball-mill-vs-rod-mill/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/ball-mill-vs-rod-mill/</guid>
     <pubDate>Sat, 12 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>Rod mills make a straight-line product. Ball mills make fines. SAG mills eat run-of-mine rock. Picking the wrong one costs you either capital or recovery.</description>
   </item>
   <item>
     <title>How to Size a Gold Recovery Flowsheet Before You Buy Equipment</title>
-    <link>https://ballmillmining.com/knowledge/gold-recovery-flowsheet-sizing/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/gold-recovery-flowsheet-sizing/</guid>
+    <link>https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/gold-recovery-flowsheet-sizing/</guid>
     <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
     <category>Solution Design</category>
     <description>Most gold plant budgets are lost before the first purchase order — in the flowsheet. Here is the order we size a circuit in, and the five numbers that change everything downstream.</description>
   </item>
   <item>
     <title>Winnermac Publishes the 2026 Gold Recovery Process Guide</title>
-    <link>https://ballmillmining.com/knowledge/gold-recovery-guide-2026/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/gold-recovery-guide-2026/</guid>
+    <link>https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/gold-recovery-guide-2026/</guid>
     <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
     <category>Company News</category>
     <description>A single reference page now covers all six routes we build for — gravity, placer washing, flotation with cyanidation, CIP, CIL and heap leaching.</description>
   </item>
   <item>
     <title>Ball Mill Grinding Media: Size, Charge and Liner Shape That Move Your P80</title>
-    <link>https://ballmillmining.com/knowledge/ball-mill-grinding-media/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/ball-mill-grinding-media/</guid>
+    <link>https://ddtyuri.github.io/knowledge/ball-mill-grinding-media/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/ball-mill-grinding-media/</guid>
     <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>Grind size is not set by the motor. It is set by the size of the balls, how much of the mill they fill, and whether the liners still lift them.</description>
   </item>
   <item>
     <title>CIP vs CIL: Layout, Residence Time and Which One Pays Back</title>
-    <link>https://ballmillmining.com/knowledge/cip-vs-cil-plant-design/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/cip-vs-cil-plant-design/</guid>
+    <link>https://ddtyuri.github.io/knowledge/cip-vs-cil-plant-design/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cip-vs-cil-plant-design/</guid>
     <pubDate>Tue, 08 Dec 2026 02:00:00 +0000</pubDate>
     <category>Solution Design</category>
     <description>CIP and CIL are often quoted as if they were interchangeable. They are not: one decision moves tank volume, carbon inventory and the whole plant layout.</description>
   </item>
   <item>
     <title>Inside a Three-Stage Crushing Circuit</title>
-    <link>https://ballmillmining.com/knowledge/three-stage-crushing-walkthrough/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/three-stage-crushing-walkthrough/</guid>
+    <link>https://ddtyuri.github.io/knowledge/three-stage-crushing-walkthrough/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/three-stage-crushing-walkthrough/</guid>
     <pubDate>Sun, 06 Dec 2026 02:00:00 +0000</pubDate>
     <category>Videos</category>
     <description>Sixty seconds through a three-stage circuit: what each crusher is doing, where the closed-side settings sit, and which screen closes which stage.</description>
   </item>
   <item>
     <title>Jaw or Cone Crusher for the Primary Stage? A Selection Table</title>
-    <link>https://ballmillmining.com/knowledge/jaw-vs-cone-primary-crusher/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/jaw-vs-cone-primary-crusher/</guid>
+    <link>https://ddtyuri.github.io/knowledge/jaw-vs-cone-primary-crusher/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/jaw-vs-cone-primary-crusher/</guid>
     <pubDate>Sat, 05 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>Jaw crushers take the blast rock; cone crushers make the shape. Knowing which job you are hiring for removes most of the argument.</description>
   </item>
   <item>
     <title>Vibrating Screen Selection: Six Numbers That Decide Throughput</title>
-    <link>https://ballmillmining.com/knowledge/vibrating-screen-selection/</link>
-    <guid isPermaLink="true">https://ballmillmining.com/knowledge/vibrating-screen-selection/</guid>
+    <link>https://ddtyuri.github.io/knowledge/vibrating-screen-selection/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/vibrating-screen-selection/</guid>
     <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
     <category>Product Knowledge</category>
     <description>Screens are usually the cheapest machine in the circuit and the most common bottleneck. Six numbers explain almost every undersized screen.</description>
