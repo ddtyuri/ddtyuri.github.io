@@ -6,7 +6,15 @@
   <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Fri, 18 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Impact or Cone Crusher for the Secondary Stage</title>
+    <link>https://ddtyuri.github.io/knowledge/impact-vs-cone-secondary/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/impact-vs-cone-secondary/</guid>
+    <pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Impact crushers win on shape and reduction ratio. Cone crushers win on abrasion cost. The decision is usually about the rock, not the budget.</description>
+  </item>
   <item>
     <title>What Actually Limits Jaw Crusher Throughput</title>
     <link>https://ddtyuri.github.io/knowledge/jaw-crusher-throughput/</link>
