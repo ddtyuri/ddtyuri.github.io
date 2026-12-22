@@ -6,7 +6,15 @@
   <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Sun, 20 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>CIL Tanks: Why Residence Time Sets Recovery, Not Tank Volume</title>
+    <link>https://ddtyuri.github.io/knowledge/cil-residence-time/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cil-residence-time/</guid>
+    <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Doubling tank volume does not double recovery. Splitting the same volume into more stages usually does more, for the price of a partition wall.</description>
+  </item>
   <item>
     <title>Impact or Cone Crusher for the Secondary Stage</title>
     <link>https://ddtyuri.github.io/knowledge/impact-vs-cone-secondary/</link>

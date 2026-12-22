@@ -60,6 +60,7 @@ ceramic-composite grades. Parts are made to order from your drawing or part numb
 
 ## Knowledge Center
 - [Knowledge Center](https://ddtyuri.github.io/knowledge/): index of process guides, equipment know-how and company news.
+- [CIL Tanks: Why Residence Time Sets Recovery, Not Tank Volume](https://ddtyuri.github.io/knowledge/cil-residence-time/): How to size CIL and CIP leaching tanks from residence time and stage number, why six stages of 4 hours beat one of 24, and how carbon concentration changes the answer.
 - [Impact or Cone Crusher for the Secondary Stage](https://ddtyuri.github.io/knowledge/impact-vs-cone-secondary/): Horizontal shaft impactors versus cone crushers in secondary duty: shape, reduction ratio, abrasion cost, moisture tolerance and the tonnage where the choice flips.
 - [What Actually Limits Jaw Crusher Throughput](https://ddtyuri.github.io/knowledge/jaw-crusher-throughput/): Why a jaw crusher delivers less than its nameplate tonnage: feed size distribution, closed-side setting, stroke, rpm, choke feeding and wear on the plates.
 - [Cone Crusher Cavity Selection: Fine, Medium or Coarse](https://ddtyuri.github.io/knowledge/cone-crusher-cavity-selection/): How to choose a cone crusher cavity for your secondary or tertiary stage: feed opening, reduction ratio, throughput, power draw and product shape.
