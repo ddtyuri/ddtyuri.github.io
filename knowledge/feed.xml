@@ -6,7 +6,15 @@
   <atom:link href="https://ddtyuri.github.io/knowledge/feed.xml" rel="self" type="application/rss+xml" />
   <description>Process design guides, equipment selection knowledge and company news from Winnermac.</description>
   <language>en-US</language>
-  <lastBuildDate>Tue, 22 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Carbon in Leach: Concentration, Size and Stage Efficiency</title>
+    <link>https://ddtyuri.github.io/knowledge/cil-carbon-management/</link>
+    <guid isPermaLink="true">https://ddtyuri.github.io/knowledge/cil-carbon-management/</guid>
+    <pubDate>Thu, 24 Dec 2026 02:00:00 +0000</pubDate>
+    <category>Product Knowledge</category>
+    <description>Carbon is where the gold ends up. Managing its concentration, size and movement is the difference between a 92 per cent and an 88 per cent circuit.</description>
+  </item>
   <item>
     <title>CIL Tanks: Why Residence Time Sets Recovery, Not Tank Volume</title>
     <link>https://ddtyuri.github.io/knowledge/cil-residence-time/</link>
